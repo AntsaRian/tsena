@@ -176,6 +176,10 @@ body {
         grid-column: 2/3;
     }
 
+    .main_p {
+        color: white;
+    }
+
     .footer {
         margin-top: 100px;
         display: flex;
@@ -191,4 +195,5 @@ body {
     .footer p {
         text-align: center;
     }
+
 }
